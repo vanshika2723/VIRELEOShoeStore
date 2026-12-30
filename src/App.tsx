@@ -23,7 +23,7 @@ const initialProducts: Product[] = [
 const initialVariants = initialProducts.flatMap(p => demoVariants(p))
 const Catalog = createContext({ products: initialProducts, variants: initialVariants })
 const money = (n: number) => `PKR ${n.toLocaleString('en-PK')}`
-const file = (path: string) => path.startsWith('http') ? path : `${import.meta.env.BASE_URL}${path}`
+const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 const collection = (key?: string, value?: string) => key && value ? `/shop?${new URLSearchParams({ [key]: value })}` : '/shop'
 const wrap = 'mx-auto w-full max-w-[1440px] px-5 sm:px-9 lg:px-14 xl:px-16'
 const heading = 'font-display text-[2.6rem] leading-[.95] font-extrabold uppercase sm:text-[3.3rem]'
