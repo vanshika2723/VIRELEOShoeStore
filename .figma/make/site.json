@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Shop premium men’s and women’s shoes, explore styles and sizes, manage your cart, and place cash-on-delivery orders with a seamless mobile-friendly experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
