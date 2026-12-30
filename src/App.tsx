@@ -108,7 +108,7 @@ function Home(cards: Cards) {
   const { products } = useContext(Catalog)
   return <>
     <section className="relative isolate flex min-h-[510px] items-end overflow-hidden bg-[#090909] sm:min-h-[523px] sm:items-center lg:min-h-[548px]">
-      <Photo src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=80" alt="Cream, black and orange sneaker suspended against dark concrete" className="absolute top-0 right-0 -z-20 h-[70%] w-full object-cover object-[72%_48%] sm:h-full sm:w-[82%] sm:object-center"/>
+      <Photo src="public/vireleo-hero.webp" alt="Cream, black and orange sneaker suspended against dark concrete" className="absolute top-0 right-0 -z-20 h-[70%] w-full object-cover object-[72%_48%] sm:h-full sm:w-[82%] sm:object-center"/>
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,#090909_8%,#090909_22%,transparent_77%)] sm:bg-[linear-gradient(90deg,#090909_5%,#090909_14%,rgba(9,9,9,.83)_29%,transparent_61%)]"/>
       <div className={`${wrap} relative pt-38 pb-10 sm:py-12`}>
         <p className={`${eyebrow} mb-4 flex items-center gap-3`}><span aria-hidden="true" className="h-px w-7 bg-signal"/> The new drop</p>
