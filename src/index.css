@@ -1,9 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-display: 'Barlow Condensed', Impact, sans-serif;
+  --color-ink: #101010;
+  --color-panel: #181818;
+  --color-line: #333333;
+  --color-muted: #b8b6b3;
+  --color-signal: #ff652e;
+}
 
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-ink font-sans text-white;
+  }
+
+  button:not(:disabled), select {
+    cursor: pointer;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
